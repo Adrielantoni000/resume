@@ -26,13 +26,6 @@ Motivated and adaptable professional with multidisciplinary experience in progra
 
 **Other:** Solar panels & photovoltaics · Game Tweaks · Game scripting · Godot · Content creation · OBS/video editing · Music production (Ardour/LMMS) · Folkloric novels · Custom USB (multi-ISO, bots, RAG)
 
-## Projects
-
-- **PromptsOrchestra:** reusable, concise prompts for one-shot app generation with the opencode CLI, including an `auditor` subagent (read-only reviewer of commands that touch Linux system internals, returns structured verdicts, never self-approves elevated actions) and a `superagent` orchestrator that delegates to the auditor before any system-affecting action.
-- **Algorithmic trading system (in development):** safety-first architecture with paper trading by default and explicit approval before any live mode. Tooling: TradingView, MetaTrader 5, Alpaca.
-- **AI governance prompt suite:** prompt files for Claude Code, GitHub Copilot, and opencode on Windows 11 + WSL2, with strict permission-escalation policies and mandatory research protocols.
-- **BookGenerator:** Python (reportlab) tool that generates structured book templates as PDFs, with GPG-signed final documents. Used for the folkloric novel *Juan Bobo y su canta'u junto a Vejigante*.
-
 ## Work experience
 
 **Solar Installation Technician** · Solar Installer, Monacillo, PR · Oct 2023 – Mar 2025
