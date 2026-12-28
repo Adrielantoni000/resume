@@ -44,7 +44,7 @@ Motivated and adaptable professional with multidisciplinary experience in progra
 ## Certifications
 
 - Python Pro Certificate: November 2025
-- Programming & Computer Technology Certificate (120 h): June 2025
+- Programming & Computer Technology Certificate (120 h): December 2025
 
 ## Education
 

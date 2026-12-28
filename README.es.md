@@ -44,7 +44,7 @@ Profesional motivado y adaptable con experiencia multidisciplinaria en programac
 ## Certificaciones
 
 - Python Pro Certificate: noviembre 2025
-- Certificado en Programación y Tecnología Computacional (120 h): junio 2025
+- Certificado en Programación y Tecnología en Computadoras (120 h): diciembre 2025
 
 ## Educación
 
