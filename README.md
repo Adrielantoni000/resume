@@ -28,6 +28,10 @@ Motivated and adaptable professional with multidisciplinary experience in progra
 
 ## Work experience
 
+**Dishwasher / Maintenance** · La Parrilla Argentina, Puerto Rico · Present
+- Wash dishes, utensils, and kitchen equipment.
+- Clean and maintain work areas.
+
 **Solar Installation Technician** · Solar Installer, Monacillo, PR · Oct 2023 – Mar 2025
 - Installed residential solar panels and photovoltaic systems.
 - Read and interpreted electrical and architectural blueprints.

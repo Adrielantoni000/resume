@@ -28,6 +28,10 @@ Profesional motivado y adaptable con experiencia multidisciplinaria en programac
 
 ## Experiencia laboral
 
+**Lavaplatos y mantenimiento** · La Parrilla Argentina, Puerto Rico · Actualidad
+- Lavo platos, utensilios y equipo de cocina.
+- Limpieza y mantenimiento de las áreas de trabajo.
+
 **Técnico de Instalación Solar** · Solar Installer, Monacillo, PR · oct. 2023 – mar. 2025
 - Instalé paneles solares residenciales y sistemas fotovoltaicos.
 - Leí e interpreté planos eléctricos y arquitectónicos.
